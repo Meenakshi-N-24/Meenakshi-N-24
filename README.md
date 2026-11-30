@@ -83,8 +83,18 @@ A product landing page designed to showcase a headphone product through a clean 
 
 ## Connect With Me
 
+### Professional & Developer Profiles
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/meena24n"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://huggingface.co/Meenakshi-N"><img src="https://img.shields.io/badge/Hugging%20Face-Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+</p>
+
+### Development Platforms & Learning
+
+<p align="center">
+  <a href="https://profile.id.smartbear.com/profile"><img src="https://img.shields.io/badge/Swagger%20%2F%20SmartBear-Profile-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" /></a>
+  <a href="https://dashboard.render.com/"><img src="https://img.shields.io/badge/Render-Dashboard-46E3B7?style=for-the-badge&logo=render&logoColor=black" /></a>
+  <a href="https://futureskillsedge.in/user/account"><img src="https://img.shields.io/badge/Honeywell-FutureSkillsEdge-E60012?style=for-the-badge" /></a>
 </p>
