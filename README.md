@@ -80,3 +80,11 @@ A product landing page designed to showcase a headphone product through a clean 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true" />
 </p>
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
