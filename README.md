@@ -69,3 +69,14 @@ A product landing page designed to showcase a headphone product through a clean 
 - Focused on creating an appealing product showcase.
 
 **[Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)**
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true" />
+</p>
