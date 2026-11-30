@@ -6,3 +6,12 @@
 <p align="center">
   Somewhere between logic and creativity.
 </p>
+## About Me
+
+I'm a developer interested in building intuitive, functional and visually engaging digital experiences.
+
+- Interested in **Frontend Development, UI/UX and Software Development**.
+- Enjoy turning ideas into practical projects.
+- Exploring modern web technologies and improving my development skills.
+- Have explored AI/ML through projects like **RedFlag**, an Indian-context scam message detection system.
+- Always curious about how things work and how they can be built better.
