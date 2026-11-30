@@ -6,7 +6,7 @@
 <p align="center">
   Somewhere between logic and creativity.
 </p>
-##About Me
+## About Me
 
 I'm a developer interested in building intuitive, functional and visually engaging digital experiences.
 
