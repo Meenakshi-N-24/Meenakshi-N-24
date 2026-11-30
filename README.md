@@ -49,3 +49,13 @@ An Indian-context SMS scam detection project that uses machine learning to ident
 - Explored scam detection in Indian communication contexts.
 
 **[Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
+
+### F1 Website Replica
+
+A frontend project recreating the visual experience of a Formula 1 website, with a focus on layout, styling and interactive elements.
+
+- Built using **HTML, CSS and JavaScript**.
+- Practiced responsive layouts and frontend interactions.
+- Explored recreating a real-world sports website interface.
+
+**[View Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)**
