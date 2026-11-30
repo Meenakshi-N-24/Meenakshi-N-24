@@ -58,4 +58,14 @@ A frontend project recreating the visual experience of a Formula 1 website, with
 - Practiced responsive layouts and frontend interactions.
 - Explored recreating a real-world sports website interface.
 
-**[View Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)**
+**[Live Demo](https://meenakshi-n-24.github.io/F1-website-replica/) · [Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)**
+
+### HeadPhone — Product Launch Landing Page
+
+A product landing page designed to showcase a headphone product through a clean and engaging web interface.
+
+- Built using **HTML and CSS**.
+- Practiced webpage layout, styling and visual presentation.
+- Focused on creating an appealing product showcase.
+
+**[Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)**
