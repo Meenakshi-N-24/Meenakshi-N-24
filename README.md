@@ -27,7 +27,9 @@ I'm a developer interested in building intuitive, functional and visually engagi
 **Data Analysis**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,jupyter" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
 **Tools & Design**
