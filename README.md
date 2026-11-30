@@ -37,3 +37,15 @@ I'm a developer interested in building intuitive, functional and visually engagi
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" />
 </p>
+
+## Featured Projects
+
+### RedFlag — Scam Message Detection
+
+An Indian-context SMS scam detection project that uses machine learning to identify suspicious messages and provide source-backed safety guidance.
+
+- Built using Python, Scikit-learn and NLP techniques.
+- Implemented TF-IDF and Logistic Regression for text classification.
+- Explored scam detection in Indian communication contexts.
+
+**[Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
