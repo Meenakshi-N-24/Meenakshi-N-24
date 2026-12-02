@@ -54,7 +54,7 @@ nvm@meenakshi:~$ _
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="./assets/nvm-pixel-room.png" width="100%" alt="NVM pixel-art workspace" />
+<img src="./assets/Screenshot 2026-12-02 160414.png" width="100%" alt="NVM pixel-art workspace" />
 
 </td>
 </tr>
