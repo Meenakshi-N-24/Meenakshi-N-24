@@ -45,7 +45,7 @@ nvm@meenakshi:~$ _
 <td width="42%" align="center" valign="middle">
 
 <!-- Replace this path with your pixel-art image -->
-<img src="./assets/nvm-pixel-room.gif" width="100%" alt="NVM pixel-art workspace" />
+<img src="./assets/image.png" width="100%" alt="NVM pixel-art workspace" />
 
 </td>
 </tr>
