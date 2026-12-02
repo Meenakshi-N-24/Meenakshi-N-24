@@ -1,21 +1,29 @@
-<!-- ============================================ -->
-<!-- NVM // DIGITAL IDENTITY 007                  -->
-<!-- MEENAKSHI NALLANDHIGAL                       -->
-<!-- ============================================ -->
+<!-- ================================================= -->
+<!-- NVM // DIGITAL IDENTITY 007                     -->
+<!-- MEENAKSHI NALLANDHIGAL                          -->
+<!-- ================================================= -->
 
 <p align="center">
   <img src="./github.png" width="100%" alt="NVM — Digital Identity 007" />
 </p>
 
 <p align="center">
-  <code>NVM // SESSION 007</code>
-  &nbsp; ✦ &nbsp;
-  <code>DESIGN · CODE · REPEAT</code>
+  <img src="https://img.shields.io/badge/NVM-111214?style=for-the-badge&labelColor=842B35" />
+  <img src="https://img.shields.io/badge/SESSION-007-842B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-9BAF70?style=for-the-badge&labelColor=111214" />
+</p>
+
+<p align="center">
+  <i>Somewhere between logic and creativity.</i>
+</p>
+
+<p align="center">
+  <code>DESIGN</code> &nbsp; ✦ &nbsp; <code>CODE</code> &nbsp; ✦ &nbsp; <code>REPEAT</code>
 </p>
 
 ---
 
-<!-- =============== INTRODUCTION =============== -->
+<!-- ================= INTRODUCTION ================= -->
 
 <table>
 <tr>
@@ -23,9 +31,11 @@
 
 # Hey, I'm Meenakshi.
 
-**NVM // DIGITAL IDENTITY 007**
+<img src="https://img.shields.io/badge/FRONTEND-8BA9D8?style=flat-square&labelColor=111214" />
+<img src="https://img.shields.io/badge/UI%2FUX-D0C7B9?style=flat-square&labelColor=111214" />
+<img src="https://img.shields.io/badge/TECH_EXPLORER-9BAF70?style=flat-square&labelColor=111214" />
 
-Frontend Developer | UI/UX Enthusiast | Tech Explorer
+**NVM // DIGITAL IDENTITY 007**
 
 A developer exploring the intersection of technology, design and problem-solving.
 
@@ -44,8 +54,7 @@ nvm@meenakshi:~$ _
 </td>
 <td width="42%" align="center" valign="middle">
 
-<!-- Replace this path with your pixel-art image -->
-<img src="./assets/Screenshot 2026-12-02 160414.png" width="100%" alt="Max as inspo" />
+<img src="./assets/nvm-pixel-room.png" width="100%" alt="NVM pixel-art workspace" />
 
 </td>
 </tr>
@@ -53,7 +62,12 @@ nvm@meenakshi:~$ _
 
 ---
 
-## `01 // about_me.exe`
+## <img src="https://img.shields.io/badge/01-842B35?style=flat-square&labelColor=111214" /> PERSONNEL FILE
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FILE-NVM--007-842B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ACCESS-GRANTED-9BAF70?style=for-the-badge&labelColor=111214" />
+</p>
 
 ```text
  /\_/\
@@ -66,22 +80,22 @@ Meow.
 
 I'm a BCA student and a curious developer who enjoys building intuitive digital experiences, experimenting with new technologies and turning ideas into functional projects.
 
-- Currently focused on **Frontend Development and UI/UX**.
-- Exploring **Python, AI/ML and Data Analysis**.
-- Enjoy experimenting with ideas and building practical projects.
+- <img src="https://img.shields.io/badge/FOCUS-Frontend_Development-8BA9D8?style=flat-square&labelColor=111214" />
+- <img src="https://img.shields.io/badge/INTEREST-UI%2FUX-842B35?style=flat-square&labelColor=111214" />
+- <img src="https://img.shields.io/badge/EXPLORING-Python_&_AI%2FML-9BAF70?style=flat-square&labelColor=111214" />
 - Always curious about how things work and how they can be built better.
 
 ---
 
-## `02 // technical_arsenal`
+## <img src="https://img.shields.io/badge/02-842B35?style=flat-square&labelColor=111214" /> TECHNICAL ARSENAL
 
-**Languages & Web Technologies**
+**// LANGUAGES & WEB TECHNOLOGIES**
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp" />
 </p>
 
-**Data Analysis**
+**// DATA ANALYSIS**
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
@@ -89,7 +103,7 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-**Tools & Design**
+**// TOOLS & DESIGN**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" />
@@ -97,20 +111,20 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
 
 ---
 
-## `03 // system_metrics`
+## <img src="https://img.shields.io/badge/03-842B35?style=flat-square&labelColor=111214" /> SYSTEM METRICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&theme=tokyonight&hide_border=true&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD&bg_color=111214" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&theme=tokyonight&hide_border=true&title_color=D0C7B9&text_color=A6B1BD&bg_color=111214" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true&background=111214&ring=842B35&fire=842B35&currStreakLabel=D0C7B9&sideLabels=A6B1BD&dates=8BA9D8" />
 </p>
 
 ---
 
-## `04 // field_operations`
+## <img src="https://img.shields.io/badge/04-842B35?style=flat-square&labelColor=111214" /> FIELD OPERATIONS
 
 <table>
 <tr>
@@ -118,11 +132,15 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
 
 ### RedFlag
 
+<img src="https://img.shields.io/badge/PROJECT-001-842B35?style=flat-square" />
+
 **Scam Message Detection**
 
 An Indian-context SMS scam detection project using machine learning to identify suspicious messages and provide source-backed safety guidance.
 
-`Python` `ML` `NLP`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/ML-F7931E?style=flat-square" />
+<img src="https://img.shields.io/badge/NLP-842B35?style=flat-square" />
 
 [Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
 
@@ -131,9 +149,13 @@ An Indian-context SMS scam detection project using machine learning to identify 
 
 ### F1 Website Replica
 
+<img src="https://img.shields.io/badge/PROJECT-002-842B35?style=flat-square" />
+
 A frontend recreation of a Formula 1 website, focusing on layout, styling and interactive elements.
 
-`HTML` `CSS` `JavaScript`
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 
 [Live Demo](https://meenakshi-n-24.github.io/F1-website-replica/) · [Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)
 
@@ -144,11 +166,14 @@ A frontend recreation of a Formula 1 website, focusing on layout, styling and in
 
 ### HeadPhone
 
+<img src="https://img.shields.io/badge/PROJECT-003-842B35?style=flat-square" />
+
 **Product Launch Landing Page**
 
-A product landing page designed to showcase a headphone product through a clean and engaging web interface.
+A product landing page designed to showcase a headphone product through a clean web interface.
 
-`HTML` `CSS`
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
 
 [Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)
 
@@ -167,13 +192,15 @@ HeadPhone/
 nvm@meenakshi:~$ _
 ```
 
+<img src="https://img.shields.io/badge/NEXT-UNDER_DEVELOPMENT-8BA9D8?style=flat-square&labelColor=111214" />
+
 </td>
 </tr>
 </table>
 
 ---
 
-## `05 // establish_connection`
+## <img src="https://img.shields.io/badge/05-842B35?style=flat-square&labelColor=111214" /> ESTABLISH CONNECTION
 
 <p align="center">
   <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/">
@@ -198,16 +225,17 @@ nvm@meenakshi:~$ _
 
 ---
 
-<!-- =============== FOOTER ====================== -->
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
+
+<img src="https://img.shields.io/badge/NVM-SESSION_007-842B35?style=for-the-badge&labelColor=111214" />
 
 ```bash
 nvm@meenakshi:~$ exit
 
 > Saving session...
 > See you in the next commit. ♡
-
 ```
 
 **END OF FILE // NVM-007**
