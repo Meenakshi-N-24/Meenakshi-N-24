@@ -1,22 +1,59 @@
-# MEENAKSHI NALLANDHIGAL
+<!-- ============================================ -->
+<!-- NVM // DIGITAL IDENTITY 007                  -->
+<!-- MEENAKSHI NALLANDHIGAL                       -->
+<!-- ============================================ -->
 
 <p align="center">
   <img src="./github.png" width="100%" alt="NVM — Digital Identity 007" />
 </p>
 
-<h2 align="center">NVM // SESSION 007</h2>
-
 <p align="center">
-  <i>Somewhere between logic and creativity.</i>
-</p>
-
-<p align="center">
-  <code>DESIGN</code> &nbsp; ✦ &nbsp; <code>CODE</code> &nbsp; ✦ &nbsp; <code>REPEAT</code>
+  <code>NVM // SESSION 007</code>
+  &nbsp; ✦ &nbsp;
+  <code>DESIGN · CODE · REPEAT</code>
 </p>
 
 ---
 
-## `01 // cat.txt`
+<!-- =============== INTRODUCTION =============== -->
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+
+# Hey, I'm Meenakshi.
+
+**NVM // DIGITAL IDENTITY 007**
+
+Frontend Developer | UI/UX Enthusiast | Tech Explorer
+
+A developer exploring the intersection of technology, design and problem-solving.
+
+```bash
+nvm@meenakshi:~$ cat interests.txt
+
+> Frontend Development
+> UI/UX
+> Web Development
+> AI/ML
+> Data Analysis
+
+nvm@meenakshi:~$ _
+```
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<!-- Replace this path with your pixel-art image -->
+<img src="./assets/nvm-pixel-room.gif" width="100%" alt="NVM pixel-art workspace" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## `01 // about_me.exe`
 
 ```text
  /\_/\
@@ -27,31 +64,16 @@ Meow.
 { Waiting for something to happen? }
 ```
 
-## `02 // identity.log`
+I'm a BCA student and a curious developer who enjoys building intuitive digital experiences, experimenting with new technologies and turning ideas into functional projects.
 
-```bash
-nvm@meenakshi:~$ cat identity.txt
+- Currently focused on **Frontend Development and UI/UX**.
+- Exploring **Python, AI/ML and Data Analysis**.
+- Enjoy experimenting with ideas and building practical projects.
+- Always curious about how things work and how they can be built better.
 
-NAME       : Meenakshi Nallandhigal
-ALIAS      : NVM
-SUBJECT    : 007
-INTERESTS  : Frontend, UI/UX, Software Development
-CURRENTLY  : Learning, experimenting, building.
-STATUS     : Still figuring things out.
+---
 
-nvm@meenakshi:~$ _
-```
-
-## `03 // about.exe`
-
-I'm interested in building intuitive digital experiences and exploring how technology and creativity come together.
-
-- Exploring frontend development and UI/UX.
-- Building projects to turn ideas into reality.
-- Experimenting with Python, AI/ML and data analysis.
-- Always curious. Always learning.
-
-## `04 // technical_arsenal`
+## `02 // technical_arsenal`
 
 **Languages & Web Technologies**
 
@@ -73,34 +95,9 @@ I'm interested in building intuitive digital experiences and exploring how techn
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" />
 </p>
 
-## `05 // field_operations`
+---
 
-### RedFlag — Scam Message Detection
-
-An Indian-context SMS scam detection project using machine learning to identify suspicious messages and provide source-backed safety guidance.
-
-- Python, Scikit-learn, TF-IDF and Logistic Regression.
-- Explores scam detection in Indian communication contexts.
-
-[Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
-
-### F1 Website Replica
-
-A frontend recreation of a Formula 1 website, focusing on layout, styling and interactive elements.
-
-- HTML, CSS and JavaScript.
-
-[Live Demo](https://meenakshi-n-24.github.io/F1-website-replica/) · [Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)
-
-### HeadPhone — Product Launch Landing Page
-
-A product landing page designed to showcase a headphone product through a clean web interface.
-
-- HTML and CSS.
-
-[Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)
-
-## `06 // system_metrics`
+## `03 // system_metrics`
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -111,23 +108,108 @@ A product landing page designed to showcase a headphone product through a clean 
   <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true" />
 </p>
 
-## `07 // establish_connection`
+---
 
-<p>
-  <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.kaggle.com/meena24n"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://huggingface.co/Meenakshi-N"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
-  <a href="https://futureskillsedge.in/user/account"><img src="https://img.shields.io/badge/FutureSkillsEdge-222222?style=for-the-badge" /></a>
-  <a href="https://profile.id.smartbear.com/profile"><img src="https://img.shields.io/badge/SmartBear-69B32E?style=for-the-badge" /></a>
-  <a href="https://dashboard.render.com/"><img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" /></a>
+## `04 // field_operations`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### RedFlag
+
+**Scam Message Detection**
+
+An Indian-context SMS scam detection project using machine learning to identify suspicious messages and provide source-backed safety guidance.
+
+`Python` `ML` `NLP`
+
+[Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
+
+</td>
+<td width="50%" valign="top">
+
+### F1 Website Replica
+
+A frontend recreation of a Formula 1 website, focusing on layout, styling and interactive elements.
+
+`HTML` `CSS` `JavaScript`
+
+[Live Demo](https://meenakshi-n-24.github.io/F1-website-replica/) · [Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### HeadPhone
+
+**Product Launch Landing Page**
+
+A product landing page designed to showcase a headphone product through a clean and engaging web interface.
+
+`HTML` `CSS`
+
+[Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)
+
+</td>
+<td width="50%" valign="top">
+
+### More projects incoming...
+
+```bash
+nvm@meenakshi:~$ ls projects/
+
+RedFlag/
+F1-Website/
+HeadPhone/
+
+nvm@meenakshi:~$ _
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## `05 // establish_connection`
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/meena24n">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://huggingface.co/Meenakshi-N">
+    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  </a>
+  <a href="https://futureskillsedge.in/user/account">
+    <img src="https://img.shields.io/badge/FutureSkillsEdge-222222?style=for-the-badge" />
+  </a>
+  <a href="https://profile.id.smartbear.com/profile">
+    <img src="https://img.shields.io/badge/SmartBear-69B32E?style=for-the-badge" />
+  </a>
+  <a href="https://dashboard.render.com/">
+    <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-<p align="center">
-  <code>nvm@meenakshi:~$ exit</code>
-</p>
+<!-- =============== FOOTER ====================== -->
 
 <p align="center">
-  <sub>END OF FILE // NVM-007</sub>
+
+```bash
+nvm@meenakshi:~$ exit
+
+> Saving session...
+> See you in the next commit. ♡
+
+```
+
+**END OF FILE // NVM-007**
+
 </p>
