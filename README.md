@@ -45,7 +45,7 @@ nvm@meenakshi:~$ _
 <td width="42%" align="center" valign="middle">
 
 <!-- Replace this path with your pixel-art image -->
-<img src="./assets/image.png" width="100%" alt="Max as inspo" />
+<img src="./assets/Screenshot 2026-12-02 160414.png" width="100%" alt="Max as inspo" />
 
 </td>
 </tr>
