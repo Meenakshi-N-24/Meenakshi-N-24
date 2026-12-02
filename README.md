@@ -10,7 +10,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/NVM-111214?style=for-the-badge&labelColor=842B35" />
   <img src="https://img.shields.io/badge/SESSION-007-842B35?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-9BAF70?style=for-the-badge&labelColor=111214" />
 </p>
 
 <p align="center">
@@ -23,7 +22,7 @@
 
 ---
 
-<!-- ================= INTRODUCTION ================= -->
+<!-- ================ INTRODUCTION ================= -->
 
 <table>
 <tr>
@@ -31,9 +30,11 @@
 
 # Hey, I'm Meenakshi.
 
-<img src="https://img.shields.io/badge/FRONTEND-8BA9D8?style=flat-square&labelColor=111214" />
-<img src="https://img.shields.io/badge/UI%2FUX-D0C7B9?style=flat-square&labelColor=111214" />
-<img src="https://img.shields.io/badge/TECH_EXPLORER-9BAF70?style=flat-square&labelColor=111214" />
+<p>
+  <img src="https://img.shields.io/badge/FRONTEND-8BA9D8?style=flat-square&labelColor=111214" />
+  <img src="https://img.shields.io/badge/UI%2FUX-D0C7B9?style=flat-square&labelColor=111214" />
+  <img src="https://img.shields.io/badge/TECH_EXPLORER-9BAF70?style=flat-square&labelColor=111214" />
+</p>
 
 **NVM // DIGITAL IDENTITY 007**
 
@@ -54,7 +55,7 @@ nvm@meenakshi:~$ _
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="./assets/Screenshot 2026-12-02 160414.png" width="100%" alt="NVM pixel-art workspace" />
+<img src="./assets/Screenshot%202026-12-02%20160414.png" width="100%" alt="NVM pixel-art workspace" />
 
 </td>
 </tr>
@@ -62,11 +63,11 @@ nvm@meenakshi:~$ _
 
 ---
 
-## <img src="https://img.shields.io/badge/01-842B35?style=flat-square&labelColor=111214" /> PERSONNEL FILE
+## ◈ 01 // PERSONNEL FILE
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FILE-NVM--007-842B35?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ACCESS-GRANTED-9BAF70?style=for-the-badge&labelColor=111214" />
+  <img src="https://img.shields.io/badge/FILE-NVM--007-842B35?style=flat-square" />
+  <img src="https://img.shields.io/badge/ACCESS-GRANTED-9BAF70?style=flat-square&labelColor=111214" />
 </p>
 
 ```text
@@ -80,51 +81,51 @@ Meow.
 
 I'm a BCA student and a curious developer who enjoys building intuitive digital experiences, experimenting with new technologies and turning ideas into functional projects.
 
-- <img src="https://img.shields.io/badge/FOCUS-Frontend_Development-8BA9D8?style=flat-square&labelColor=111214" />
-- <img src="https://img.shields.io/badge/INTEREST-UI%2FUX-842B35?style=flat-square&labelColor=111214" />
-- <img src="https://img.shields.io/badge/EXPLORING-Python_&_AI%2FML-9BAF70?style=flat-square&labelColor=111214" />
-- Always curious about how things work and how they can be built better.
+- **Focus:** Frontend Development
+- **Creative interest:** UI/UX
+- **Exploring:** Python, AI/ML and Data Analysis
+- **Current mission:** Learning, experimenting and building practical projects.
 
 ---
 
-## <img src="https://img.shields.io/badge/02-842B35?style=flat-square&labelColor=111214" /> TECHNICAL ARSENAL
+## ◈ 02 // TECHNICAL ARSENAL
 
-**// LANGUAGES & WEB TECHNOLOGIES**
+**Languages & Web Technologies**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp" height="42" />
 </p>
 
-**// DATA ANALYSIS**
+**Data Analysis**
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="42" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="42" />
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="42" />
 </p>
 
-**// TOOLS & DESIGN**
+**Tools & Design**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" height="42" />
 </p>
 
 ---
 
-## <img src="https://img.shields.io/badge/03-842B35?style=flat-square&labelColor=111214" /> SYSTEM METRICS
+## ◈ 03 // SYSTEM METRICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&theme=tokyonight&hide_border=true&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD&bg_color=111214" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&theme=tokyonight&hide_border=true&title_color=D0C7B9&text_color=A6B1BD&bg_color=111214" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&hide_border=true&bg_color=111214&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&hide_border=true&bg_color=111214&title_color=D0C7B9&text_color=A6B1BD" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&theme=tokyonight&hide_border=true&background=111214&ring=842B35&fire=842B35&currStreakLabel=D0C7B9&sideLabels=A6B1BD&dates=8BA9D8" />
+  <img src="https://streak-stats.demolab.com?user=Meenakshi-N-24&hide_border=true&background=111214&ring=842B35&fire=842B35&currStreakLabel=D0C7B9&sideLabels=A6B1BD&dates=8BA9D8" />
 </p>
 
 ---
 
-## <img src="https://img.shields.io/badge/04-842B35?style=flat-square&labelColor=111214" /> FIELD OPERATIONS
+## ◈ 04 // FIELD OPERATIONS
 
 <table>
 <tr>
@@ -132,15 +133,14 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
 
 ### RedFlag
 
-<img src="https://img.shields.io/badge/PROJECT-001-842B35?style=flat-square" />
-
 **Scam Message Detection**
 
 An Indian-context SMS scam detection project using machine learning to identify suspicious messages and provide source-backed safety guidance.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/ML-F7931E?style=flat-square" />
-<img src="https://img.shields.io/badge/NLP-842B35?style=flat-square" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="25" />
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="25" />
+</p>
 
 [Live Demo](https://meenakshi-n-24.github.io/RedFlag/) · [Source Code](https://github.com/Meenakshi-N-24/RedFlag)
 
@@ -149,13 +149,11 @@ An Indian-context SMS scam detection project using machine learning to identify 
 
 ### F1 Website Replica
 
-<img src="https://img.shields.io/badge/PROJECT-002-842B35?style=flat-square" />
-
 A frontend recreation of a Formula 1 website, focusing on layout, styling and interactive elements.
 
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" height="25" />
+</p>
 
 [Live Demo](https://meenakshi-n-24.github.io/F1-website-replica/) · [Source Code](https://github.com/Meenakshi-N-24/F1-website-replica)
 
@@ -166,14 +164,13 @@ A frontend recreation of a Formula 1 website, focusing on layout, styling and in
 
 ### HeadPhone
 
-<img src="https://img.shields.io/badge/PROJECT-003-842B35?style=flat-square" />
-
 **Product Launch Landing Page**
 
-A product landing page designed to showcase a headphone product through a clean web interface.
+A product landing page designed to showcase a headphone product through a clean and engaging web interface.
 
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" height="25" />
+</p>
 
 [Live Demo](https://meenakshi-n-24.github.io/-product-launch-/)
 
@@ -192,44 +189,47 @@ HeadPhone/
 nvm@meenakshi:~$ _
 ```
 
-<img src="https://img.shields.io/badge/NEXT-UNDER_DEVELOPMENT-8BA9D8?style=flat-square&labelColor=111214" />
-
 </td>
 </tr>
 </table>
 
 ---
 
-## <img src="https://img.shields.io/badge/05-842B35?style=flat-square&labelColor=111214" /> ESTABLISH CONNECTION
+## ◈ 05 // ESTABLISH CONNECTION
 
 <p align="center">
   <a href="https://www.linkedin.com/in/meenakshi-nallandhigal-56b26937b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="32" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.kaggle.com/meena24n">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="32" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://huggingface.co/Meenakshi-N">
-    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+    <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="32" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://futureskillsedge.in/user/account">
-    <img src="https://img.shields.io/badge/FutureSkillsEdge-222222?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/FutureSkillsEdge-842B35?style=flat-square" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://profile.id.smartbear.com/profile">
-    <img src="https://img.shields.io/badge/SmartBear-69B32E?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/SmartBear-69B32E?style=flat-square" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://dashboard.render.com/">
-    <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/render/FFFFFF" height="32" />
   </a>
 </p>
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<p align="center">
+  <img src="https://img.shields.io/badge/NVM-SESSION_007-842B35?style=for-the-badge&labelColor=111214" />
+</p>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/NVM-SESSION_007-842B35?style=for-the-badge&labelColor=111214" />
 
 ```bash
 nvm@meenakshi:~$ exit
