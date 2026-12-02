@@ -231,8 +231,6 @@ nvm@meenakshi:~$ _
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Meenakshi-N-24&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
-
 ```bash
 nvm@meenakshi:~$ exit
 
