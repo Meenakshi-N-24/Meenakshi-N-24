@@ -28,7 +28,7 @@ A developer exploring the intersection of technology, design and problem-solving
 I'm a BCA student and a curious developer who enjoys building intuitive digital experiences, experimenting with new technologies and turning ideas into functional projects.
 
 - Currently focused on: Frontend Development & UI/UX
-- Exploring: Python, AI/ML and Data Analysis
+- Exploring: Python, AI/ML, Data Science and Analysis
 - Goal: Build impactful projects and grow as a developer
 
 ---
@@ -74,8 +74,9 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
 ### ◈ 03 // SYSTEM METRICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&hide_border=true&bg_color=111214&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&hide_border=true&bg_color=111214&title_color=D0C7B9&text_color=A6B1BD" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Meenakshi-N-24&show_icons=true&hide_border=true&bg_color=111214&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD" />
+  &nbsp;
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&hide_border=true&bg_color=111214&title_color=D0C7B9&text_color=A6B1BD" />
 </p>
 
 <p align="center">
@@ -83,7 +84,7 @@ I'm a BCA student and a curious developer who enjoys building intuitive digital 
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Meenakshi-N-24&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
+  <img src="https://trophy.ryglcloud.net/?username=Meenakshi-N-24&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
 </p>
 
 ---
