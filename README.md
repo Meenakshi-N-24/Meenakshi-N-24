@@ -10,7 +10,7 @@
 <h1 align="left">Hey, I'm Meenakshi.</h1>
 
 <img src="./assets/Screenshot%202026-12-02%20160414.png"
-     height="250"
+     height="255"
      align="right"
      alt="Max Verstappen">
 
