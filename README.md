@@ -9,17 +9,30 @@
 
 <h1 align="left">Hey, I'm Meenakshi.</h1>
 
-<p><code>NVM // DIGITAL IDENTITY 007</code></p>
+<table>
+  <tr>
+    <td width="65%" valign="middle">
 
-**Frontend Developer · UI/UX Enthusiast · Tech Explorer**
+      <h3>NVM // DIGITAL IDENTITY 007</h3>
 
-> Somewhere between logic and creativity.
+      **Frontend Developer · UI/UX Enthusiast · Tech Explorer**
 
-I build clean, responsive interfaces and small ML tools that solve real problems, like spotting scam messages before someone falls for them.
+      > Somewhere between logic and creativity.
 
-`nvm@meenakshi:~$ cat interests.txt`
+      I build clean, responsive interfaces and small ML tools that solve real problems, like spotting scam messages before someone falls for them.
 
-`> Frontend` &nbsp; `> UI/UX` &nbsp; `> Web Development` &nbsp; `> AI/ML` &nbsp; `> Data Analysis`
+      <br>
+
+      `nvm@meenakshi:~$ cat interests.txt`
+
+      `> Frontend` &nbsp; `> UI/UX` &nbsp; `> Web Development` &nbsp; `> AI/ML` &nbsp; `> Data Analysis`
+
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/Screenshot 2026-12-02 160414.png" width="260" alt="Max Verstappen">
+    </td>
+  </tr>
+</table>
 
 ---
 
