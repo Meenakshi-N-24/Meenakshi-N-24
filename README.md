@@ -1,4 +1,4 @@
- <p align="center">
+<p align="center">
   <img src="./github.png" width="100%" alt="Meenakshi - Design, Code, Repeat" />
 </p>
 
@@ -10,7 +10,7 @@
 <h1 align="left">Hey, I'm Meenakshi.</h1>
 
 <img src="./assets/Screenshot%202026-12-02%20160414.png"
-     height="270"
+     height="215"
      align="right"
      alt="Max Verstappen">
 
@@ -25,8 +25,6 @@ I build clean, responsive interfaces and small ML tools that solve real problems
 `nvm@meenakshi:~$ cat interests.txt`
 
 `> Frontend` &nbsp; `> UI/UX` &nbsp; `> Web Development` &nbsp; `> AI/ML` &nbsp; `> Data Analysis`
-
-<br clear="right">
 
 ---
 
@@ -84,7 +82,7 @@ A product launch landing page with a clean, responsive layout and a focus on vis
 
 ### ◈ 03 // TECHNICAL ARSENAL
 
-<table>
+<table width="100%">
 <tr>
 <td width="65%" valign="middle">
 
@@ -112,7 +110,7 @@ A product launch landing page with a clean, responsive layout and a focus on vis
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/ascii_terminal_cat_transparent.png" width="300" alt="ASCII cat at a terminal" />
+<img src="./assets/ascii_terminal_cat_transparent.png" width="560" alt="ASCII cat at a terminal" />
 
 </td>
 </tr>
@@ -123,9 +121,9 @@ A product launch landing page with a clean, responsive layout and a focus on vis
 ### ◈ 04 // SYSTEM METRICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Meenakshi-N-24&show_icons=true&hide_border=true&bg_color=111214&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Meenakshi-N-24&show_icons=true&hide_border=true&bg_color=111214&title_color=D0C7B9&icon_color=842B35&text_color=A6B1BD" alt="GitHub statistics" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&hide_border=true&bg_color=111214&title_color=D0C7B9&text_color=A6B1BD" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Meenakshi-N-24&layout=compact&hide_border=true&bg_color=111214&title_color=D0C7B9&text_color=A6B1BD" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -133,14 +131,10 @@ A product launch landing page with a clean, responsive layout and a focus on vis
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Meenakshi-N-24&theme=onedark&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=Meenakshi-N-24&theme=onedark&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
 </p>
 
 ---
-
-<p align="center">
-  <img src="./assets/ascii_hands_folder_transparent.png" width="700" alt="ASCII hands creating" />
-</p>
 
 ### ◈ 05 // ESTABLISH CONNECTION
 
@@ -168,6 +162,10 @@ A product launch landing page with a clean, responsive layout and a focus on vis
   <a href="https://profile.id.smartbear.com/profile">
     <img src="https://img.shields.io/badge/SmartBear-52A447?style=flat-square" alt="SmartBear" />
   </a>
+</p>
+
+<p align="center">
+  <img src="./assets/ascii_hands_folder_transparent.png" width="700" alt="ASCII hands creating" />
 </p>
 
 ---
